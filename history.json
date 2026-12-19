@@ -17550,5 +17550,12 @@
     "gold_oz": 3694.3601,
     "silver_oz": 43.246,
     "source": "daily-sync"
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": 1797641372741,
+    "gold_oz": 3657.75,
+    "silver_oz": 42.9065,
+    "source": "daily-sync"
   }
 ]
